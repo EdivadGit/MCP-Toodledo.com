@@ -1,0 +1,14 @@
+{
+  "name": "toodledo-mcp",
+  "version": "1.0.0",
+  "description": "MCP server per leggere e modificare i task su Toodledo",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "auth": "node auth.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}
